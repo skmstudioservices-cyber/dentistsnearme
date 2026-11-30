@@ -1,0 +1,69 @@
+{
+  "origin": "https://dentistsnearme.pages.dev",
+  "siteName": "Dentists Near Me",
+  "slug": "dental-clinic-selection-and-visit-guide",
+  "categoryLabel": "dental clinic",
+  "kicker": "Dental clinic selection",
+  "title": "Choosing a Dentist Near You: Qualifications, Consultation, Costs and Clinic Checks",
+  "description": "Compare nearby dental clinics with a checklist for practitioner credentials, consultation, treatment estimates, hygiene and follow-up care.",
+  "intro": "A dental clinic listing helps you find a location, but it does not verify a practitioner's registration, clinical suitability or current appointment availability. Confirm the treating dentist, consultation process and written cost estimate before agreeing to treatment.",
+  "guideCardTitle": "Dental clinic guide: credentials, estimates and follow-up",
+  "guideCardDescription": "Prepare questions for a dental visit and understand what to confirm before treatment.",
+  "sections": [
+    {
+      "heading": "Confirm the practitioner and the service",
+      "body": "Dental consultations, cleaning, fillings, root canal treatment, orthodontics, oral surgery and emergency dental care are different services. Ask who will examine you and whether the clinic can provide the required service. You can ask for the dentist's registration details and use the relevant official professional council or state register to verify credentials.",
+      "points": [
+        "Confirm the dentist's name and professional registration details.",
+        "Ask whether the clinic provides the service you need.",
+        "Describe symptoms and relevant medical history to the clinician.",
+        "For severe swelling, trauma or uncontrolled bleeding, seek urgent professional care."
+      ]
+    },
+    {
+      "heading": "Understand the treatment plan and total estimate",
+      "body": "Before a planned procedure, ask the dentist to explain the diagnosis, alternatives, expected visits, risks, aftercare and itemised costs. A low introductory price may not include imaging, materials, follow-up visits or medicines. Request a written treatment plan and clarify what happens if the plan changes.",
+      "points": [
+        "Ask what the examination or imaging fee includes.",
+        "Request a written estimate for each stage of treatment.",
+        "Ask about alternatives, expected visits and aftercare.",
+        "Check payment, cancellation and receipt terms."
+      ]
+    },
+    {
+      "heading": "Check hygiene and follow-up arrangements",
+      "body": "Observe whether instruments are handled and sterilised appropriately, surfaces are cleaned between patients and disposable items are used where intended. Ask how the clinic schedules follow-ups and whom to contact if a symptom worsens after treatment. Do not rely on a directory or online review for a diagnosis.",
+      "points": [
+        "Look for clear instrument sterilisation and clean treatment areas.",
+        "Ask how records and X-rays are shared or retained.",
+        "Keep prescriptions, invoices and treatment notes.",
+        "Follow the treating professional's aftercare instructions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can I verify a dentist's registration in India?",
+      "a": "Ask for the dentist's registration details and check the relevant official professional council or state register. A clinic listing alone is not proof of registration."
+    },
+    {
+      "q": "Should I ask for a treatment estimate before a dental procedure?",
+      "a": "Yes. Ask for the diagnosis, alternatives, number of visits, itemised charges, aftercare and any possible additional costs in writing."
+    },
+    {
+      "q": "How do I know whether a clinic follows hygiene practices?",
+      "a": "Ask how instruments are cleaned and sterilised, and observe handling of reusable tools and disposable items. Raise questions before treatment begins."
+    },
+    {
+      "q": "Can a directory tell me which dental treatment I need?",
+      "a": "No. A directory supports discovery only. Diagnosis and treatment decisions should come from a qualified dental professional after an examination."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Dental Council of India",
+      "url": "https://dciindia.gov.in/",
+      "note": "Official dental education and professional regulatory information."
+    }
+  ]
+}

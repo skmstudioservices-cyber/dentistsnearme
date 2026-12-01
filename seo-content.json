@@ -65,5 +65,66 @@
       "url": "https://dciindia.gov.in/",
       "note": "Official dental education and professional regulatory information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "dentist-selection-appointment-and-clinic-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "dental clinic",
+      "title": "Choosing a Dentist: Appointment, Treatment Questions and Clinic Hygiene",
+      "description": "A patient-focused checklist for comparing dental clinics, preparing for an appointment, asking treatment questions and understanding follow-up care.",
+      "intro": "A nearby dental clinic listing helps you discover providers, but it does not verify qualifications, treatment suitability or appointment availability. Confirm the dentist's registration and clinic details, explain your needs and ask questions before agreeing to a procedure.",
+      "sections": [
+        {
+          "heading": "Check the dentist and clinic details",
+          "body": "Confirm the dentist's name, clinic address, registration information and the services offered. If you need a specialist, ask about the relevant training and experience. A map listing or review is not a substitute for checking professional credentials or discussing whether the clinic can handle your concern.",
+          "points": [
+            "Confirm the clinic's current address and appointment availability.",
+            "Ask for the dentist's professional registration details.",
+            "Check whether the clinic offers the type of consultation you need."
+          ]
+        },
+        {
+          "heading": "Prepare for the consultation",
+          "body": "Explain symptoms, duration, previous dental treatment, allergies and medicines you take. Ask what examination or imaging is proposed and why. Request a clear explanation of options, risks, expected visits and costs before treatment begins, and take time to consider non-emergency decisions.",
+          "points": [
+            "Share relevant medical and dental history accurately.",
+            "Ask about treatment options, risks, alternatives and expected visits.",
+            "Request a written estimate for planned procedures."
+          ]
+        },
+        {
+          "heading": "Understand hygiene and aftercare",
+          "body": "Observe whether the clinic follows visible infection-control procedures and uses appropriate sterilisation practices. Ask how instruments are cleaned and what aftercare is needed. For severe swelling, uncontrolled bleeding or breathing difficulty, seek urgent medical assistance rather than waiting for a routine appointment.",
+          "points": [
+            "Ask about instrument sterilisation and infection-control practices.",
+            "Follow the clinician's aftercare instructions and review schedule.",
+            "Seek urgent help for severe or rapidly worsening symptoms."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do I verify a dentist's credentials?",
+          "a": "Ask for the dentist's registration details and verify them through the appropriate professional council or official register where available."
+        },
+        {
+          "q": "Should I agree to treatment during the first visit?",
+          "a": "For non-emergency care, ask about options, risks, alternatives and costs before consenting. You can seek another qualified opinion."
+        },
+        {
+          "q": "Can online ratings confirm a dental clinic is safe?",
+          "a": "Ratings are not proof of qualifications or clinical quality. Confirm credentials and discuss hygiene and treatment with the clinic."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Dental Council of India",
+          "url": "https://dciindia.gov.in/",
+          "note": "Official dental education and professional regulatory information."
+        }
+      ]
+    }
   ]
 }
